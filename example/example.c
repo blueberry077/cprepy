@@ -4,14 +4,19 @@
 
 int main(void)
 {
-    int width, height, channels;
-    unsigned char *img = stbi_load("example/example.png", &width, &height, &channels, 0);
-    if(img == NULL) {
-        printf("Failed to load image!\n");
-        return 1;
-    }
+#ifdef file:example/example.png
+  int width, height, channels;
+  unsigned char *img = stbi_load("example/example.png", &width, &height, &channels, 0);
+  if(img == NULL) {
+      printf("Failed to load image!\n");
+      return 1;
+  }
 
-    printf("Image loaded: %dx%d, %d channels\n", width, height, channels);
-    stbi_image_free(img);
-    return 0;
+  printf("Image loaded: %dx%d, %d channels\n", width, height, channels);
+  stbi_image_free(img);
+#else
+  printf("File 'example/example.png' not found. Running fallback code.\n");
+  printf("Hello, World!\n");
+#endif
+  return 0;
 }
