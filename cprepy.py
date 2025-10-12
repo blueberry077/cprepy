@@ -79,7 +79,7 @@ def preprocess(file: str, output_file: str) -> None:
 
 def main() -> None:
   if len(sys.argv) < 3:
-    print("cprepy - Marc-Daniel DALEBA - v1.0")
+    print("cprepy - Marc-Daniel DALEBA - v1.1")
     print("preprocessor for C in Python\n")
     print("error: no file to preprocess provided")
     print("usage: python cprepy.py <filename> <outputfile>")
