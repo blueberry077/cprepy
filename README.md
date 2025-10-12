@@ -5,6 +5,7 @@ cprepy is a small C/C++ preprocessor written in Python.
 It allows custom directives, currently supporting:
 
 - `#include` from HTTP / HTTPS URLs
+- `#ifdef/ifndef` to check if a file exists
 - (future custom commands can be added easily)
 
 It reads a source file, resolves the directives, and outputs a new source file ready for compilation.

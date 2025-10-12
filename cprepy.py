@@ -6,8 +6,9 @@
 # Author: Marc-Daniel DALEBA
 # Description:
 #   cprepy is C/C++ Preprocessor written in Python
-#   It currently allows to include files from:
-#     . HTTP and HTTPS URLs
+#   It currently allows to:
+#     . Include HTTP and HTTPS URLs
+#     . Conditional preprocessing if a file exists
 #   
 #   It generates a new source file and resolves
 #   includes.
